@@ -1,0 +1,6 @@
+{
+  "name": "Reddy & Reddy Motors – Maruti Suzuki ARENA Eluru",
+  "description": "Authorized Maruti Suzuki ARENA dealership in Vatluru, Eluru, Andhra Pradesh. Explore Brezza, Swift, Dzire, Ertiga, WagonR, Celerio, Alto K10 & Eeco, book test drives, request on-road prices, finance, insurance, exchange & authorized service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
