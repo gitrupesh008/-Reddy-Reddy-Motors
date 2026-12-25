@@ -19,3 +19,7 @@ Complete responsive dealership website and backend API for **Reddy & Reddy Motor
 2. Install dependencies: `npm install`
 3. Build production bundle: `npm run build`
 4. Start production server: `npm start`
+
+## GitHub Pages
+
+The public frontend is deployed to GitHub Pages by `.github/workflows/pages.yml` on pushes to `main`. GitHub Pages serves static files only; enquiry submission and the dealer admin API require the Node.js server described above.

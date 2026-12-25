@@ -18,8 +18,13 @@ import { ContactPage } from './pages/ContactPage';
 import { AdminPage } from './pages/AdminPage';
 
 function normalizePath(pathname: string): string {
-  if (!pathname || pathname === '/') return '/';
-  return pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const appPath =
+    basePath && (pathname === basePath || pathname.startsWith(`${basePath}/`))
+      ? pathname.slice(basePath.length) || '/'
+      : pathname;
+  if (!appPath || appPath === '/') return '/';
+  return appPath.endsWith('/') ? appPath.slice(0, -1) : appPath;
 }
 
 export default function App() {
@@ -62,7 +67,11 @@ export default function App() {
     const clean = normalizePath(path);
     setPreselectedModel(model || '');
     if (normalizePath(window.location.pathname) !== clean) {
-      window.history.pushState({}, '', clean);
+      window.history.pushState(
+        {},
+        '',
+        `${import.meta.env.BASE_URL}${clean.slice(1)}`
+      );
     }
     setCurrentPath(clean);
     window.scrollTo({ top: 0, behavior: 'smooth' });
