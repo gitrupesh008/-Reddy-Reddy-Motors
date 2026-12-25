@@ -1,8 +1,15 @@
 import { DealershipSettings, FaqItem, GalleryItem, VehicleModel } from '../types';
 
-export const HERO_SHOWROOM_IMAGE = '/src/assets/images/hero_arena_showroom_1798188754417.jpg';
-export const SERVICE_WORKSHOP_IMAGE = '/src/assets/images/service_workshop_bay_1798188753535.jpg';
-export const ARENA_LOGO_IMAGE = '/assets/aistudio/Logo_474c86d1.jfif';
+const publicAsset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
+export const HERO_SHOWROOM_IMAGE = publicAsset(
+  '/src/assets/images/hero_arena_showroom_1798188754417.jpg'
+);
+export const SERVICE_WORKSHOP_IMAGE = publicAsset(
+  '/src/assets/images/service_workshop_bay_1798188753535.jpg'
+);
+export const ARENA_LOGO_IMAGE = publicAsset('/assets/aistudio/Logo_474c86d1.jfif');
 
 export const DEFAULT_SETTINGS: DealershipSettings = {
   dealershipName: 'Reddy & Reddy Motors',
@@ -54,7 +61,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Petrol and factory-fitted S-CNG fuel options (variant dependent)',
       'Manual and automatic transmission choices',
     ],
-    imageUrl: '/assets/cars/brezza.jpg',
+    imageUrl: publicAsset('/assets/cars/brezza.jpg'),
     colorSwatches: [
       { name: 'Exuberant Blue', hex: '#1B3B96', accentHex: '#2B59C3' },
       { name: 'Pearl Arctic White', hex: '#E6EAF0', accentHex: '#FFFFFF' },
@@ -85,7 +92,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Choice of 5-speed manual or 5-speed AMT gearbox',
       'Backed by authorized Maruti Suzuki service network',
     ],
-    imageUrl: '/assets/cars/swift.jpg',
+    imageUrl: publicAsset('/assets/cars/swift.jpg'),
     colorSwatches: [
       { name: 'Sizzling Red', hex: '#B91C2E', accentHex: '#DC2626' },
       { name: 'Luster Blue', hex: '#1E40AF', accentHex: '#3B82F6' },
@@ -116,7 +123,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Available in 5-speed manual and convenient AMT transmissions',
       'Popular choice for family and executive commuters in Eluru',
     ],
-    imageUrl: '/assets/cars/dzire.jpg',
+    imageUrl: publicAsset('/assets/cars/dzire.jpg'),
     colorSwatches: [
       { name: 'Pearl Arctic White', hex: '#E9EDF3', accentHex: '#FFFFFF' },
       { name: 'Gallant Red', hex: '#881337', accentHex: '#BE123C' },
@@ -147,7 +154,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       '5-speed manual and 6-speed automatic choices (variant dependent)',
       'Easy entry, airy cabin, and trusted resale demand',
     ],
-    imageUrl: '/assets/cars/ertiga.jpg',
+    imageUrl: publicAsset('/assets/cars/ertiga.jpg'),
     colorSwatches: [
       { name: 'Splendid Silver', hex: '#94A3B8', accentHex: '#CBD5E1' },
       { name: 'Auburn Red', hex: '#6B2229', accentHex: '#92353E' },
@@ -178,7 +185,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Convenient manual and AMT gearbox selections',
       'Practical daily hatchback with low running complexity',
     ],
-    imageUrl: '/assets/cars/wagonr.jpg',
+    imageUrl: publicAsset('/assets/cars/wagonr.jpg'),
     colorSwatches: [
       { name: 'Poolside Blue', hex: '#1D56A0', accentHex: '#3B82F6' },
       { name: 'Silky Silver', hex: '#A0A9B4', accentHex: '#D1D5DB' },
@@ -209,7 +216,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Available with 5-speed manual and AMT transmissions',
       'Straightforward ownership backed by genuine parts',
     ],
-    imageUrl: '/assets/cars/celerio.jpg',
+    imageUrl: publicAsset('/assets/cars/celerio.jpg'),
     colorSwatches: [
       { name: 'Speedy Blue', hex: '#1D4ED8', accentHex: '#60A5FA' },
       { name: 'Caffeine Brown', hex: '#574337', accentHex: '#7A6252' },
@@ -240,7 +247,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       'Easy-to-drive compact proportions with AMT option',
       'Wide authorized service and spare parts support',
     ],
-    imageUrl: '/assets/cars/alto-k10.jpg',
+    imageUrl: publicAsset('/assets/cars/alto-k10.jpg'),
     colorSwatches: [
       { name: 'Sizzling Red', hex: '#B91C1C', accentHex: '#EF4444' },
       { name: 'Solid White', hex: '#E8ECF2', accentHex: '#FFFFFF' },
@@ -271,7 +278,7 @@ export const DEFAULT_VEHICLES: VehicleModel[] = [
       '1.2L petrol and CNG options with 5-speed manual transmission',
       'Straightforward maintenance with genuine Maruti Suzuki parts',
     ],
-    imageUrl: '/assets/cars/eeco.jpg',
+    imageUrl: publicAsset('/assets/cars/eeco.jpg'),
     colorSwatches: [
       { name: 'Solid White', hex: '#E8EDF2', accentHex: '#FFFFFF' },
       { name: 'Metallic Silky Silver', hex: '#94A3B8', accentHex: '#CBD5E1' },
@@ -303,7 +310,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Maruti Suzuki Brezza',
     category: 'Vehicle Showcase',
     caption: 'Official Maruti Suzuki ARENA Brezza compact SUV available for test drives and on-road pricing enquiries in Eluru.',
-    imageUrl: '/assets/cars/brezza.jpg',
+    imageUrl: publicAsset('/assets/cars/brezza.jpg'),
     vehicleSlug: 'brezza',
   },
   {
@@ -311,7 +318,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Maruti Suzuki Swift',
     category: 'Vehicle Showcase',
     caption: 'Official Maruti Suzuki ARENA Swift hatchback available in petrol and CNG options.',
-    imageUrl: '/assets/cars/swift.jpg',
+    imageUrl: publicAsset('/assets/cars/swift.jpg'),
     vehicleSlug: 'swift',
   },
   {
@@ -319,7 +326,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Maruti Suzuki Dzire',
     category: 'Vehicle Showcase',
     caption: 'Official Maruti Suzuki ARENA Dzire compact sedan crafted for family and executive commutes in Eluru.',
-    imageUrl: '/assets/cars/dzire.jpg',
+    imageUrl: publicAsset('/assets/cars/dzire.jpg'),
     vehicleSlug: 'dzire',
   },
   {
@@ -327,7 +334,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Maruti Suzuki Ertiga',
     category: 'Vehicle Showcase',
     caption: 'Official Maruti Suzuki ARENA Ertiga 7-seater MPV tailored for highway and extended family journeys.',
-    imageUrl: '/assets/cars/ertiga.jpg',
+    imageUrl: publicAsset('/assets/cars/ertiga.jpg'),
     vehicleSlug: 'ertiga',
   },
 ];

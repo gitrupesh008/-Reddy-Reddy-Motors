@@ -21,7 +21,7 @@ export function SeoHead({ title, description, path }: SeoHeadProps) {
     setMeta('meta[name="twitter:title"]', title);
     setMeta('meta[name="twitter:description"]', description);
 
-    const canonicalUrl = `${window.location.origin}${path}`;
+    const canonicalUrl = `${window.location.origin}${import.meta.env.BASE_URL}${path.slice(1)}`;
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
